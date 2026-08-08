@@ -1,0 +1,22 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "S": {
+            "item": "minecraft:string"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "C": {
+            "item": "minecraft:chest"
+        },
+        "G": {
+            "item": "minecraft:gold_ingot"
+        }
+    },
+    "pattern": ["SLS","LCL","GLG"],
+    "result": {
+        "id": "yet_another_backpack_mod:medium_backpack",
+        "count": 1
+    }
+}

@@ -1,0 +1,15 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "yet_another_backpack_mod:item/small_backpack",
+		"layer1": "yet_another_backpack_mod:item/small_backpack_overlay"
+	},
+	"overrides": [
+		{
+			"predicate": {
+				"custom_model_data": 31101
+			},
+			"model": "yet_another_backpack_mod:item/small_backpack_3d"
+		}
+	]
+}

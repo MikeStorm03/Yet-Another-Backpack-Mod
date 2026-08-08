@@ -1,0 +1,38 @@
+{
+	"format_version": "1.21.1",
+	"credit": "Made by MikeStorm03",
+	"textures": {
+		"layer0": "yet_another_backpack_mod:item/small_backpack_3d",
+		"particle": "yet_another_backpack_mod:item/medium_backpack_3d"
+	},
+	"elements": [
+		{
+			"name": "1",
+			"from": [2, 2, 2],
+			"to": [14, 18, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 10, 5]},
+			"faces": {
+				"north": {"uv": [10, 8, 16, 16], "texture": "#layer0"},
+				"east": {"uv": [13, 0, 16, 8], "texture": "#layer0"},
+				"south": {"uv": [13, 0, 16, 4], "texture": "#layer0"},
+				"west": {"uv": [16, 0, 13, 8], "texture": "#layer0"},
+				"up": {"uv": [16, 11, 10, 8], "texture": "#layer0"},
+				"down": {"uv": [16, 8, 10, 11], "texture": "#layer0"}
+			}
+		},
+		{
+			"name": "0",
+			"from": [2, 2, 2],
+			"to": [14, 18, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 10, 5]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 8], "texture": "#layer0", "tintindex": 0},
+				"east": {"uv": [0, 8, 3, 16], "texture": "#layer0", "tintindex": 0},
+				"south": {"uv": [6, 0, 12, 8], "texture": "#layer0", "tintindex": 0},
+				"west": {"uv": [3, 8, 0, 16], "texture": "#layer0", "tintindex": 0},
+				"up": {"uv": [9, 11, 3, 8], "texture": "#layer0", "tintindex": 0},
+				"down": {"uv": [9, 11, 3, 14], "texture": "#layer0", "tintindex": 0}
+			}
+		}
+	]
+}

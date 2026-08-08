@@ -1,0 +1,22 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "S": {
+            "item": "minecraft:string"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "C": {
+            "item": "minecraft:chest"
+        },
+        "D": {
+            "item": "minecraft:diamond"
+        }
+    },
+    "pattern": ["SLS","LCL","DLD"],
+    "result": {
+        "id": "yet_another_backpack_mod:large_backpack",
+        "count": 1
+    }
+}

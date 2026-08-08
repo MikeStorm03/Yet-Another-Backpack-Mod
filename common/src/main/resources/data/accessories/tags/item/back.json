@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+        "yet_another_backpack_mod:small_backpack",
+        "yet_another_backpack_mod:medium_backpack",
+        "yet_another_backpack_mod:large_backpack"
+    ]
+}
